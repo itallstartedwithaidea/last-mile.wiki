@@ -32,7 +32,7 @@ Last Mile 360 does not run any LLM inference infrastructure. No GPUs, no CUDA, n
 
 **Why Claude**: Best-in-class for code understanding, instruction following, and structured output. Low hallucination rate on security-relevant judgments.
 
-**Model**: `claude-sonnet-4-20250514` (balances quality and cost)
+**Model**: `claude-sonnet-5-5` (balances quality and cost)
 
 ### Tier 2: Cloudflare Workers AI
 
@@ -54,7 +54,7 @@ Last Mile 360 does not run any LLM inference infrastructure. No GPUs, no CUDA, n
 
 **Used for**:
 - Fallback when Claude API is unavailable
-- Specific tasks where GPT-4 or Gemini has an edge (rare)
+- Specific tasks where GPT or Gemini has an edge (rare)
 - A/B testing model quality for specific rule types
 
 **Why fallback matters**: A security scanner that goes down when an API provider has an outage is not a security scanner. The fallback chain ensures findings are always produced.
