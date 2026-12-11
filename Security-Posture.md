@@ -105,7 +105,7 @@ Via Cloudflare AI Gateway:
 - Workers AI (Tier 2) keeps data within Cloudflare's network — no external transmission
 
 ### No Training on Customer Data
-- Anthropic: Claude API explicitly does not train on API inputs ([Anthropic Usage Policy](https://www.anthropic.com/policies))
+- Anthropic: Claude API explicitly does not train on API inputs ([Anthropic Commercial Terms](https://www.anthropic.com/legal/commercial-terms))
 - OpenAI: API usage with data retention disabled ([OpenAI API Data Usage](https://openai.com/policies))
 - Cloudflare Workers AI: Data processed at the edge, not stored or used for training
 - All agreements are zero-data-retention for API tier usage
